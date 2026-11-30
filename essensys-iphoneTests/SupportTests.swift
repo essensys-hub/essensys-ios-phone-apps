@@ -298,7 +298,7 @@ import Testing
     @Test func email_parameters_target_support_with_the_zip() {
         let pkg = SupportPackage(zip: URL(fileURLWithPath: "/tmp/essensys-support-ios-test.zip"), summary: "Résumé", subject: "Support Essensys — test")
         let p = SupportMail.parameters(pkg)
-        #expect(p == SupportMail.Parameters(recipients: ["support_essensys@rhinosys.fr"], subject: "Support Essensys — test",
+        #expect(p == SupportMail.Parameters(recipients: ["support@essensys.fr"], subject: "Support Essensys — test",
                                             body: "Résumé", mimeType: "application/zip", fileName: "essensys-support-ios-test.zip"))
     }
 

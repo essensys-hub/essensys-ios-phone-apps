@@ -10,7 +10,7 @@ Le 2026-10-30, un utilisateur pilote a écrit « rien ne fonctionne » avec une 
 - Bouton **Support** dans Réglages et sur l'écran de connexion (l'utilisateur qui n'arrive pas à se connecter doit pouvoir l'utiliser).
 - Série de **tests techniques en lecture seule** lancés depuis le téléphone : appareil et appli, réseau (DNS, temps de réponse HTTPS vers mon.essensys.fr, certificat), portail cloud, gateway en mode local, réglages de l'appli. Aucune commande n'est envoyée à l'armoire.
 - **Journal interne** des requêtes et événements de l'appli, sans contenu sensible.
-- **Bundle zip** (résumé, résultats détaillés, journal) et ouverture de l'appli email vers l'adresse support (`support_essensys@rhinosys.fr` pour l'instant), avec le zip en pièce jointe.
+- **Bundle zip** (résumé, résultats détaillés, journal) et ouverture de l'appli email vers l'adresse support (`support@essensys.fr`), avec le zip en pièce jointe.
 - Version 2.3.0, release `ios-v2.3.0`.
 
 ## Capabilities

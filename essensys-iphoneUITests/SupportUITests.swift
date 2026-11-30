@@ -40,7 +40,7 @@ final class SupportUITests: XCTestCase {
         XCTAssertTrue(app.buttons["support-send"].waitForExistence(timeout: 30))
         XCTAssertEqual(app.staticTexts["check-online-status"].label, "OK")
         let mail = sendAndReadMail(app)
-        XCTAssertTrue(mail.hasPrefix("support_essensys@rhinosys.fr|Support Essensys — "), mail)
+        XCTAssertTrue(mail.hasPrefix("support@essensys.fr|Support Essensys — "), mail)
         XCTAssertTrue(mail.contains("|essensys-support-ios-"), mail)
         XCTAssertTrue(mail.hasSuffix(".zip|application/zip"), mail)
         // Lecture seule : le diagnostic n'a envoyé aucune commande.

@@ -24,4 +24,4 @@ Le bouton **Support** prépare un diagnostic seulement à votre demande : versio
 Il n'est jamais transmis automatiquement : l'application ouvre votre messagerie avec le message prérempli, vous pouvez le relire, le modifier ou l'annuler, et c'est vous qui l'envoyez depuis votre propre adresse.
 
 ## 5. Contact
-Pour toute question concernant cette politique de confidentialité, vous pouvez nous contacter via la page du projet.
+Pour toute question concernant cette politique de confidentialité, écrivez à support@essensys.fr ou passez par la page du projet.
