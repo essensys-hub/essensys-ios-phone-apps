@@ -29,7 +29,7 @@ Les trois fichiers sont écrits dans un dossier temporaire, puis zippés sans d�
 *Alternative écartée* : une librairie zip (ZIPFoundation), dépendance inutile pour trois petits fichiers.
 
 ### D4 — Email : `MFMailComposeViewController`
-Si `MFMailComposeViewController.canSendMail()` : destinataire, objet, corps (résumé) et pièce jointe `application/zip`. Sinon : `ShareLink`/`UIActivityViewController` avec le zip et le résumé. Adresse dans `Info.plist` (`EssensysSupportEmail` = `support_essensys@rhinosys.fr`).
+Si `MFMailComposeViewController.canSendMail()` : destinataire, objet, corps (résumé) et pièce jointe `application/zip`. Sinon : `ShareLink`/`UIActivityViewController` avec le zip et le résumé. Adresse dans `Info.plist` (`EssensysSupportEmail` = `support@essensys.fr`).
 
 ### D5 — Écran Support
 Écran poussé depuis Réglages et depuis l'écran de connexion : liste des tests avec leur statut au fil de l'eau, puis « Envoyer au support » et « Relancer ». Accessible en release.

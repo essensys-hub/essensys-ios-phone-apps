@@ -10,7 +10,7 @@ import SwiftUI
 /// Paramètres du message, testés sans présenter le composeur (design D4, D6).
 enum SupportMail {
     static var address: String {
-        Bundle.main.object(forInfoDictionaryKey: "EssensysSupportEmail") as? String ?? "support_essensys@rhinosys.fr"
+        Bundle.main.object(forInfoDictionaryKey: "EssensysSupportEmail") as? String ?? "support@essensys.fr"
     }
 
     struct Parameters: Equatable {

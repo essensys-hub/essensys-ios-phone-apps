@@ -72,7 +72,7 @@ Le bundle SHALL être un fichier zip nommé `essensys-support-ios-<version>-<AAA
 - **THEN** aucune des valeurs du token, du cookie ou du mot de passe n'apparaît dans les fichiers du zip
 
 ### Requirement: Résumé et envoi par email
-L'appli SHALL montrer le résumé des tests avant l'envoi. Sur « Envoyer au support », elle SHALL ouvrir une appli email avec : destinataire l'adresse support configurée (`support_essensys@rhinosys.fr`), objet « Support Essensys — <version> — <date> », le résumé dans le corps et le zip en pièce jointe. L'utilisateur reste libre de modifier ou d'annuler le message. Si aucun compte Mail n'est configuré, l'appli SHALL proposer le partage du zip par une autre appli.
+L'appli SHALL montrer le résumé des tests avant l'envoi. Sur « Envoyer au support », elle SHALL ouvrir une appli email avec : destinataire l'adresse support configurée (`support@essensys.fr`), objet « Support Essensys — <version> — <date> », le résumé dans le corps et le zip en pièce jointe. L'utilisateur reste libre de modifier ou d'annuler le message. Si aucun compte Mail n'est configuré, l'appli SHALL proposer le partage du zip par une autre appli.
 
 #### Scenario: Envoi
 - **WHEN** l'utilisateur appuie sur « Envoyer au support » après les tests
